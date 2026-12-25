@@ -63,6 +63,7 @@ DEFAULTS = {
   'firms_css'             => 'div.scrolling-block.firms-list-block',
   'inn_regex'             => 'ИНН:?\s*(\d{10,12})',
   'not_found_text'        => 'Ошибка 404',
+  'forbidden_text'        => 'Ошибка 403',
   'test_client_id'        => ''
 }.freeze
 
@@ -441,6 +442,16 @@ class IikoCollector
     js('return document.body ? (document.body.innerText || "").substring(0, 20000) : "";').to_s
   end
 
+  def page_forbidden?(body)
+    marker = @cfg['forbidden_text'].to_s
+    !marker.empty? && body.to_s.include?(marker)
+  end
+
+  # Страница точно не загрузится: кабинета нет или доступ запрещён. Ждать её нет смысла.
+  def page_dead?(body)
+    page_not_found?(body) || page_forbidden?(body)
+  end
+
   def page_not_found?(body)
     marker = @cfg['not_found_text'].to_s
     !marker.empty? && body.to_s.include?(marker)
@@ -536,14 +547,22 @@ class IikoCollector
     sleep(int('cabinet_pause'))
     expected = int('cabinet_expected_rows')
     got = if firms
-            wait_firms_block(int('cabinet_timeout')) || page_not_found?(body_text)
+            wait_firms_block(int('cabinet_timeout')) || page_dead?(body_text)
           elsif expected.positive?
-            wait_for(int('cabinet_timeout'), 1) { rows_count(css) == expected || page_not_found?(body_text) }
+            wait_for(int('cabinet_timeout'), 1) { rows_count(css) == expected || page_dead?(body_text) }
           else
             wait_table_stable(css, int('cabinet_timeout'))
           end
     page = js(JS_CABINET, css, @cfg['cabinet_name_css'], @cfg['cabinet_uid_css'], @cfg['firms_css'])
     return [nil, { 'client_id' => cid, 'ok' => false, 'error' => 'not_found' }] if page_not_found?(page['body'])
+    if page_forbidden?(page['body'])
+      current = (@browser.url rescue url)
+      save_debug("forbidden_#{cid}")
+      log("client_id=#{cid}: доступ запрещён (#{@cfg['forbidden_text']}), адрес: #{current}")
+      return [nil, { 'client_id' => cid, 'ok' => false,
+                     'error' => "#{@cfg['forbidden_text']}: нет доступа по адресу #{current} — вход в iiko на этом адресе " \
+                                'не действует, проверьте адрес в настройках' }]
+    end
     unless got
       n = rows_count(css)
       current = (@browser.url rescue '?')
@@ -570,7 +589,7 @@ class IikoCollector
     last = nil
     same = 0
     wait_for(timeout, 1) do
-      return true if page_not_found?(body_text)
+      return true if page_dead?(body_text)
       len = js(JS_FIRMS_LEN, @cfg['firms_css']).to_i
       same = len.positive? && len == last ? same + 1 : 0
       last = len

@@ -439,14 +439,19 @@
 									<ContextMenu name="н_not_found_textКонтекстноеМеню" id="185"/>
 									<ExtendedTooltip name="н_not_found_textРасширеннаяПодсказка" id="186"/>
 								</InputField>
-								<InputField name="н_test_client_id" id="187">
+								<InputField name="н_forbidden_text" id="187">
+									<DataPath>н_forbidden_text</DataPath>
+									<ContextMenu name="н_forbidden_textКонтекстноеМеню" id="188"/>
+									<ExtendedTooltip name="н_forbidden_textРасширеннаяПодсказка" id="189"/>
+								</InputField>
+								<InputField name="н_test_client_id" id="190">
 									<DataPath>н_test_client_id</DataPath>
-									<ContextMenu name="н_test_client_idКонтекстноеМеню" id="188"/>
-									<ExtendedTooltip name="н_test_client_idРасширеннаяПодсказка" id="189"/>
+									<ContextMenu name="н_test_client_idКонтекстноеМеню" id="191"/>
+									<ExtendedTooltip name="н_test_client_idРасширеннаяПодсказка" id="192"/>
 								</InputField>
 							</ChildItems>
 						</UsualGroup>
-						<UsualGroup name="ГруппаНастроек6" id="190">
+						<UsualGroup name="ГруппаНастроек6" id="193">
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
@@ -456,57 +461,57 @@
 							<Group>Vertical</Group>
 							<Representation>WeakSeparation</Representation>
 							<ShowTitle>true</ShowTitle>
-							<ExtendedTooltip name="ГруппаНастроек6РасширеннаяПодсказка" id="191"/>
+							<ExtendedTooltip name="ГруппаНастроек6РасширеннаяПодсказка" id="194"/>
 							<ChildItems>
-								<InputField name="н_firms_marker" id="192">
+								<InputField name="н_firms_marker" id="195">
 									<DataPath>н_firms_marker</DataPath>
-									<ContextMenu name="н_firms_markerКонтекстноеМеню" id="193"/>
-									<ExtendedTooltip name="н_firms_markerРасширеннаяПодсказка" id="194"/>
+									<ContextMenu name="н_firms_markerКонтекстноеМеню" id="196"/>
+									<ExtendedTooltip name="н_firms_markerРасширеннаяПодсказка" id="197"/>
 								</InputField>
-								<InputField name="н_inv_col_number" id="195">
+								<InputField name="н_inv_col_number" id="198">
 									<DataPath>н_inv_col_number</DataPath>
-									<ContextMenu name="н_inv_col_numberКонтекстноеМеню" id="196"/>
-									<ExtendedTooltip name="н_inv_col_numberРасширеннаяПодсказка" id="197"/>
+									<ContextMenu name="н_inv_col_numberКонтекстноеМеню" id="199"/>
+									<ExtendedTooltip name="н_inv_col_numberРасширеннаяПодсказка" id="200"/>
 								</InputField>
-								<InputField name="н_inv_col_date" id="198">
+								<InputField name="н_inv_col_date" id="201">
 									<DataPath>н_inv_col_date</DataPath>
-									<ContextMenu name="н_inv_col_dateКонтекстноеМеню" id="199"/>
-									<ExtendedTooltip name="н_inv_col_dateРасширеннаяПодсказка" id="200"/>
+									<ContextMenu name="н_inv_col_dateКонтекстноеМеню" id="202"/>
+									<ExtendedTooltip name="н_inv_col_dateРасширеннаяПодсказка" id="203"/>
 								</InputField>
-								<InputField name="н_inv_col_paid" id="201">
+								<InputField name="н_inv_col_paid" id="204">
 									<DataPath>н_inv_col_paid</DataPath>
-									<ContextMenu name="н_inv_col_paidКонтекстноеМеню" id="202"/>
-									<ExtendedTooltip name="н_inv_col_paidРасширеннаяПодсказка" id="203"/>
+									<ContextMenu name="н_inv_col_paidКонтекстноеМеню" id="205"/>
+									<ExtendedTooltip name="н_inv_col_paidРасширеннаяПодсказка" id="206"/>
 								</InputField>
-								<InputField name="н_inv_col_inn" id="204">
+								<InputField name="н_inv_col_inn" id="207">
 									<DataPath>н_inv_col_inn</DataPath>
-									<ContextMenu name="н_inv_col_innКонтекстноеМеню" id="205"/>
-									<ExtendedTooltip name="н_inv_col_innРасширеннаяПодсказка" id="206"/>
+									<ContextMenu name="н_inv_col_innКонтекстноеМеню" id="208"/>
+									<ExtendedTooltip name="н_inv_col_innРасширеннаяПодсказка" id="209"/>
 								</InputField>
-								<InputField name="н_inv_col_period" id="207">
+								<InputField name="н_inv_col_period" id="210">
 									<DataPath>н_inv_col_period</DataPath>
-									<ContextMenu name="н_inv_col_periodКонтекстноеМеню" id="208"/>
-									<ExtendedTooltip name="н_inv_col_periodРасширеннаяПодсказка" id="209"/>
+									<ContextMenu name="н_inv_col_periodКонтекстноеМеню" id="211"/>
+									<ExtendedTooltip name="н_inv_col_periodРасширеннаяПодсказка" id="212"/>
 								</InputField>
-								<InputField name="н_inv_col_status" id="210">
+								<InputField name="н_inv_col_status" id="213">
 									<DataPath>н_inv_col_status</DataPath>
-									<ContextMenu name="н_inv_col_statusКонтекстноеМеню" id="211"/>
-									<ExtendedTooltip name="н_inv_col_statusРасширеннаяПодсказка" id="212"/>
+									<ContextMenu name="н_inv_col_statusКонтекстноеМеню" id="214"/>
+									<ExtendedTooltip name="н_inv_col_statusРасширеннаяПодсказка" id="215"/>
 								</InputField>
-								<InputField name="н_inv_col_sum" id="213">
+								<InputField name="н_inv_col_sum" id="216">
 									<DataPath>н_inv_col_sum</DataPath>
-									<ContextMenu name="н_inv_col_sumКонтекстноеМеню" id="214"/>
-									<ExtendedTooltip name="н_inv_col_sumРасширеннаяПодсказка" id="215"/>
+									<ContextMenu name="н_inv_col_sumКонтекстноеМеню" id="217"/>
+									<ExtendedTooltip name="н_inv_col_sumРасширеннаяПодсказка" id="218"/>
 								</InputField>
-								<InputField name="н_kzt_rate" id="216">
+								<InputField name="н_kzt_rate" id="219">
 									<DataPath>н_kzt_rate</DataPath>
-									<ContextMenu name="н_kzt_rateКонтекстноеМеню" id="217"/>
-									<ExtendedTooltip name="н_kzt_rateРасширеннаяПодсказка" id="218"/>
+									<ContextMenu name="н_kzt_rateКонтекстноеМеню" id="220"/>
+									<ExtendedTooltip name="н_kzt_rateРасширеннаяПодсказка" id="221"/>
 								</InputField>
-								<InputField name="н_portion_size" id="219">
+								<InputField name="н_portion_size" id="222">
 									<DataPath>н_portion_size</DataPath>
-									<ContextMenu name="н_portion_sizeКонтекстноеМеню" id="220"/>
-									<ExtendedTooltip name="н_portion_sizeРасширеннаяПодсказка" id="221"/>
+									<ContextMenu name="н_portion_sizeКонтекстноеМеню" id="223"/>
+									<ExtendedTooltip name="н_portion_sizeРасширеннаяПодсказка" id="224"/>
 								</InputField>
 							</ChildItems>
 						</UsualGroup>
@@ -1230,7 +1235,22 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_test_client_id" id="50">
+		<Attribute name="н_forbidden_text" id="50">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Текст «доступ запрещён»</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_test_client_id" id="51">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1245,7 +1265,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_firms_marker" id="51">
+		<Attribute name="н_firms_marker" id="52">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1260,7 +1280,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_inv_col_number" id="52">
+		<Attribute name="н_inv_col_number" id="53">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1276,7 +1296,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_inv_col_date" id="53">
+		<Attribute name="н_inv_col_date" id="54">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1292,7 +1312,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_inv_col_paid" id="54">
+		<Attribute name="н_inv_col_paid" id="55">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1308,7 +1328,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_inv_col_inn" id="55">
+		<Attribute name="н_inv_col_inn" id="56">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1324,7 +1344,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_inv_col_period" id="56">
+		<Attribute name="н_inv_col_period" id="57">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1340,7 +1360,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_inv_col_status" id="57">
+		<Attribute name="н_inv_col_status" id="58">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1356,7 +1376,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_inv_col_sum" id="58">
+		<Attribute name="н_inv_col_sum" id="59">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1372,7 +1392,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_kzt_rate" id="59">
+		<Attribute name="н_kzt_rate" id="60">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1388,7 +1408,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_portion_size" id="60">
+		<Attribute name="н_portion_size" id="61">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
