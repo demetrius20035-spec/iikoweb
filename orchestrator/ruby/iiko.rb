@@ -527,13 +527,17 @@ class IikoCollector
   end
 
   # Открывает кабинет и ждёт, пока таблица «дорисуется». Возвращает данные страницы или запись об ошибке.
-  def open_cabinet(url_key, cid)
+  # firms: true — страница годится, как только на ней появился блок юр. лиц, сколько бы строк ни было в таблице
+  # (у кабинетов с длинным списком юр. лиц строк бывает не 6, и старый iikoWatir4 на таких ждал бесконечно).
+  def open_cabinet(url_key, cid, firms: false)
     url = @cfg[url_key].to_s.gsub('{client_id}', cid)
     css = @cfg['cabinet_tbody_css']
     goto(url)
     sleep(int('cabinet_pause'))
     expected = int('cabinet_expected_rows')
-    got = if expected.positive?
+    got = if firms
+            wait_firms_block(int('cabinet_timeout')) || page_not_found?(body_text)
+          elsif expected.positive?
             wait_for(int('cabinet_timeout'), 1) { rows_count(css) == expected || page_not_found?(body_text) }
           else
             wait_table_stable(css, int('cabinet_timeout'))
@@ -546,10 +550,32 @@ class IikoCollector
       log("client_id=#{cid}: не дождались таблицы (строк #{n}), адрес в браузере: #{current}")
       save_debug("timeout_#{cid}")
       hint = n.negative? ? ' (таблицы нет на странице — не та страница или нет входа)' : ''
+      if firms
+        flen = (js(JS_FIRMS_LEN, @cfg['firms_css']).to_i rescue -1)
+        hint += flen.negative? ? " (нет блока юр. лиц #{@cfg['firms_css']})" : ' (блок юр. лиц пуст)'
+      end
       return [nil, { 'client_id' => cid, 'ok' => false,
                      'error' => "timeout: строк в таблице #{n}, ожидалось #{expected > 0 ? expected : 'стабильное число'}#{hint}; адрес: #{current}" }]
     end
     [page, nil]
+  end
+
+  JS_FIRMS_LEN = <<~JS.freeze
+    var e = document.querySelector(arguments[0]);
+    return e ? (e.innerText || e.textContent || '').length : -1;
+  JS
+
+  # Ждёт, пока блок юр. лиц появится и его текст перестанет меняться 2 секунды (список догружается).
+  def wait_firms_block(timeout)
+    last = nil
+    same = 0
+    wait_for(timeout, 1) do
+      return true if page_not_found?(body_text)
+      len = js(JS_FIRMS_LEN, @cfg['firms_css']).to_i
+      same = len.positive? && len == last ? same + 1 : 0
+      last = len
+      same >= 2
+    end
   end
 
   def mode_cabinets
@@ -566,7 +592,7 @@ class IikoCollector
   def mode_firms
     inn_re = Regexp.new(@cfg['inn_regex'])
     each_client('firms_in.txt', 'firms.jsonl') do |cid|
-      page, err = open_cabinet('firms_url', cid)
+      page, err = open_cabinet('firms_url', cid, firms: true)
       next err if err
       if page['firms_html'].nil?
         save_debug("firms_#{cid}")
