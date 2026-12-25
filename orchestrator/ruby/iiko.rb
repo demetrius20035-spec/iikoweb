@@ -34,13 +34,15 @@ DEFAULTS = {
 
   'invoices_url'          => 'https://partners.iiko.ru/ru/cabinet/invoices/get-for-customers-ajax?invoiceStatus%5B0%5D=All&subdealersSelect%5B%5D=all&invoice_created_from={date_from}&invoice_created_to={date_to}&invoice_payment_from=&invoice_payment_to=&search_by=client&query=&perPage=70000',
   'cabinet_url'           => 'https://partners.iiko.ru/ru/cabinet/client-area/index.html?clientId={client_id}',
-  'firms_url'             => 'https://pp.iiko.ru/ru/cabinet/client-area/index.html?clientId={client_id}',
+  'firms_url'             => 'https://partners.iiko.ru/ru/cabinet/client-area/index.html?clientId={client_id}',
 
   'browser'               => 'firefox',
   'browser_binary'        => '',
   'driver_path'           => '',
   'headless'              => false,
   'browser_restart_every' => 300,
+  'browser_start_attempts' => 5,
+  'browser_start_wait'    => 60,
 
   'login_timeout'         => 60,
   'login_pause'           => 5,
@@ -211,17 +213,31 @@ class IikoCollector
 
   # ---------------------------------------------- браузер и вход
 
+  # Firefox, который при старте ставит обновление, закрывается сам («unexpectedly closed with status 0»)
+  # и не запускается, пока обновление не доустановится. Поэтому ждём и пробуем снова.
   def start_browser
-    headless = truthy?(@cfg['headless'])
+    attempts = [int('browser_start_attempts'), 1].max
+    wait = int('browser_start_wait')
+    attempt = 0
     begin
-      launch_browser(headless)
+      attempt += 1
+      launch_browser(truthy?(@cfg['headless']))
+    rescue StopRequested
+      raise
     rescue StandardError => e
-      log("Браузер не запустился: #{e.class}: #{e.message}")
-      log_environment
-      raise if headless
-      # Под служебной учёткой сервера 1С Firefox с окном часто сразу закрывается («unexpectedly closed with status 0»).
-      log('Пробую ещё раз без окна (headless). Если так работает — включите «Браузер без окна» в настройках.')
-      launch_browser(true)
+      log("Браузер не запустился (попытка #{attempt} из #{attempts}): #{e.class}: #{e.message}")
+      log_environment if attempt == 1
+      raise if attempt >= attempts
+      msg = "Браузер не запустился (возможно, обновляется), повтор через #{wait} с, попытка #{attempt + 1} из #{attempts}"
+      log(msg)
+      @st.update('message' => msg)
+      deadline = Time.now + wait
+      while Time.now < deadline
+        check_stop!
+        @st.update # сердцебиение
+        sleep 1
+      end
+      retry
     end
     @pages_since_start = 0
   end
@@ -526,8 +542,12 @@ class IikoCollector
     return [nil, { 'client_id' => cid, 'ok' => false, 'error' => 'not_found' }] if page_not_found?(page['body'])
     unless got
       n = rows_count(css)
+      current = (@browser.url rescue '?')
+      log("client_id=#{cid}: не дождались таблицы (строк #{n}), адрес в браузере: #{current}")
+      save_debug("timeout_#{cid}")
+      hint = n.negative? ? ' (таблицы нет на странице — не та страница или нет входа)' : ''
       return [nil, { 'client_id' => cid, 'ok' => false,
-                     'error' => "timeout: строк в таблице #{n}, ожидалось #{expected > 0 ? expected : 'стабильное число'}" }]
+                     'error' => "timeout: строк в таблице #{n}, ожидалось #{expected > 0 ? expected : 'стабильное число'}#{hint}; адрес: #{current}" }]
     end
     [page, nil]
   end

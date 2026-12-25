@@ -291,19 +291,29 @@
 									<ContextMenu name="н_browser_restart_everyКонтекстноеМеню" id="109"/>
 									<ExtendedTooltip name="н_browser_restart_everyРасширеннаяПодсказка" id="110"/>
 								</InputField>
-								<InputField name="н_driver_path" id="111">
-									<DataPath>н_driver_path</DataPath>
-									<ContextMenu name="н_driver_pathКонтекстноеМеню" id="112"/>
-									<ExtendedTooltip name="н_driver_pathРасширеннаяПодсказка" id="113"/>
+								<InputField name="н_browser_start_attempts" id="111">
+									<DataPath>н_browser_start_attempts</DataPath>
+									<ContextMenu name="н_browser_start_attemptsКонтекстноеМеню" id="112"/>
+									<ExtendedTooltip name="н_browser_start_attemptsРасширеннаяПодсказка" id="113"/>
 								</InputField>
-								<InputField name="н_browser_binary" id="114">
+								<InputField name="н_browser_start_wait" id="114">
+									<DataPath>н_browser_start_wait</DataPath>
+									<ContextMenu name="н_browser_start_waitКонтекстноеМеню" id="115"/>
+									<ExtendedTooltip name="н_browser_start_waitРасширеннаяПодсказка" id="116"/>
+								</InputField>
+								<InputField name="н_driver_path" id="117">
+									<DataPath>н_driver_path</DataPath>
+									<ContextMenu name="н_driver_pathКонтекстноеМеню" id="118"/>
+									<ExtendedTooltip name="н_driver_pathРасширеннаяПодсказка" id="119"/>
+								</InputField>
+								<InputField name="н_browser_binary" id="120">
 									<DataPath>н_browser_binary</DataPath>
-									<ContextMenu name="н_browser_binaryКонтекстноеМеню" id="115"/>
-									<ExtendedTooltip name="н_browser_binaryРасширеннаяПодсказка" id="116"/>
+									<ContextMenu name="н_browser_binaryКонтекстноеМеню" id="121"/>
+									<ExtendedTooltip name="н_browser_binaryРасширеннаяПодсказка" id="122"/>
 								</InputField>
 							</ChildItems>
 						</UsualGroup>
-						<UsualGroup name="ГруппаНастроек4" id="117">
+						<UsualGroup name="ГруппаНастроек4" id="123">
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
@@ -313,61 +323,61 @@
 							<Group>Vertical</Group>
 							<Representation>WeakSeparation</Representation>
 							<ShowTitle>true</ShowTitle>
-							<ExtendedTooltip name="ГруппаНастроек4РасширеннаяПодсказка" id="118"/>
+							<ExtendedTooltip name="ГруппаНастроек4РасширеннаяПодсказка" id="124"/>
 							<ChildItems>
-								<InputField name="н_login_timeout" id="119">
+								<InputField name="н_login_timeout" id="125">
 									<DataPath>н_login_timeout</DataPath>
-									<ContextMenu name="н_login_timeoutКонтекстноеМеню" id="120"/>
-									<ExtendedTooltip name="н_login_timeoutРасширеннаяПодсказка" id="121"/>
+									<ContextMenu name="н_login_timeoutКонтекстноеМеню" id="126"/>
+									<ExtendedTooltip name="н_login_timeoutРасширеннаяПодсказка" id="127"/>
 								</InputField>
-								<InputField name="н_login_pause" id="122">
+								<InputField name="н_login_pause" id="128">
 									<DataPath>н_login_pause</DataPath>
-									<ContextMenu name="н_login_pauseКонтекстноеМеню" id="123"/>
-									<ExtendedTooltip name="н_login_pauseРасширеннаяПодсказка" id="124"/>
+									<ContextMenu name="н_login_pauseКонтекстноеМеню" id="129"/>
+									<ExtendedTooltip name="н_login_pauseРасширеннаяПодсказка" id="130"/>
 								</InputField>
-								<InputField name="н_page_timeout" id="125">
+								<InputField name="н_page_timeout" id="131">
 									<DataPath>н_page_timeout</DataPath>
-									<ContextMenu name="н_page_timeoutКонтекстноеМеню" id="126"/>
-									<ExtendedTooltip name="н_page_timeoutРасширеннаяПодсказка" id="127"/>
+									<ContextMenu name="н_page_timeoutКонтекстноеМеню" id="132"/>
+									<ExtendedTooltip name="н_page_timeoutРасширеннаяПодсказка" id="133"/>
 								</InputField>
-								<InputField name="н_stable_seconds" id="128">
+								<InputField name="н_stable_seconds" id="134">
 									<DataPath>н_stable_seconds</DataPath>
-									<ContextMenu name="н_stable_secondsКонтекстноеМеню" id="129"/>
-									<ExtendedTooltip name="н_stable_secondsРасширеннаяПодсказка" id="130"/>
+									<ContextMenu name="н_stable_secondsКонтекстноеМеню" id="135"/>
+									<ExtendedTooltip name="н_stable_secondsРасширеннаяПодсказка" id="136"/>
 								</InputField>
-								<InputField name="н_cabinet_timeout" id="131">
+								<InputField name="н_cabinet_timeout" id="137">
 									<DataPath>н_cabinet_timeout</DataPath>
-									<ContextMenu name="н_cabinet_timeoutКонтекстноеМеню" id="132"/>
-									<ExtendedTooltip name="н_cabinet_timeoutРасширеннаяПодсказка" id="133"/>
+									<ContextMenu name="н_cabinet_timeoutКонтекстноеМеню" id="138"/>
+									<ExtendedTooltip name="н_cabinet_timeoutРасширеннаяПодсказка" id="139"/>
 								</InputField>
-								<InputField name="н_cabinet_pause" id="134">
+								<InputField name="н_cabinet_pause" id="140">
 									<DataPath>н_cabinet_pause</DataPath>
-									<ContextMenu name="н_cabinet_pauseКонтекстноеМеню" id="135"/>
-									<ExtendedTooltip name="н_cabinet_pauseРасширеннаяПодсказка" id="136"/>
+									<ContextMenu name="н_cabinet_pauseКонтекстноеМеню" id="141"/>
+									<ExtendedTooltip name="н_cabinet_pauseРасширеннаяПодсказка" id="142"/>
 								</InputField>
-								<InputField name="н_page_retries" id="137">
+								<InputField name="н_page_retries" id="143">
 									<DataPath>н_page_retries</DataPath>
-									<ContextMenu name="н_page_retriesКонтекстноеМеню" id="138"/>
-									<ExtendedTooltip name="н_page_retriesРасширеннаяПодсказка" id="139"/>
+									<ContextMenu name="н_page_retriesКонтекстноеМеню" id="144"/>
+									<ExtendedTooltip name="н_page_retriesРасширеннаяПодсказка" id="145"/>
 								</InputField>
-								<InputField name="н_retry_pause" id="140">
+								<InputField name="н_retry_pause" id="146">
 									<DataPath>н_retry_pause</DataPath>
-									<ContextMenu name="н_retry_pauseКонтекстноеМеню" id="141"/>
-									<ExtendedTooltip name="н_retry_pauseРасширеннаяПодсказка" id="142"/>
+									<ContextMenu name="н_retry_pauseКонтекстноеМеню" id="147"/>
+									<ExtendedTooltip name="н_retry_pauseРасширеннаяПодсказка" id="148"/>
 								</InputField>
-								<InputField name="н_start_timeout" id="143">
+								<InputField name="н_start_timeout" id="149">
 									<DataPath>н_start_timeout</DataPath>
-									<ContextMenu name="н_start_timeoutКонтекстноеМеню" id="144"/>
-									<ExtendedTooltip name="н_start_timeoutРасширеннаяПодсказка" id="145"/>
+									<ContextMenu name="н_start_timeoutКонтекстноеМеню" id="150"/>
+									<ExtendedTooltip name="н_start_timeoutРасширеннаяПодсказка" id="151"/>
 								</InputField>
-								<InputField name="н_heartbeat_timeout" id="146">
+								<InputField name="н_heartbeat_timeout" id="152">
 									<DataPath>н_heartbeat_timeout</DataPath>
-									<ContextMenu name="н_heartbeat_timeoutКонтекстноеМеню" id="147"/>
-									<ExtendedTooltip name="н_heartbeat_timeoutРасширеннаяПодсказка" id="148"/>
+									<ContextMenu name="н_heartbeat_timeoutКонтекстноеМеню" id="153"/>
+									<ExtendedTooltip name="н_heartbeat_timeoutРасширеннаяПодсказка" id="154"/>
 								</InputField>
 							</ChildItems>
 						</UsualGroup>
-						<UsualGroup name="ГруппаНастроек5" id="149">
+						<UsualGroup name="ГруппаНастроек5" id="155">
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
@@ -377,66 +387,66 @@
 							<Group>Vertical</Group>
 							<Representation>WeakSeparation</Representation>
 							<ShowTitle>true</ShowTitle>
-							<ExtendedTooltip name="ГруппаНастроек5РасширеннаяПодсказка" id="150"/>
+							<ExtendedTooltip name="ГруппаНастроек5РасширеннаяПодсказка" id="156"/>
 							<ChildItems>
-								<InputField name="н_invoices_tbody_css" id="151">
+								<InputField name="н_invoices_tbody_css" id="157">
 									<DataPath>н_invoices_tbody_css</DataPath>
-									<ContextMenu name="н_invoices_tbody_cssКонтекстноеМеню" id="152"/>
-									<ExtendedTooltip name="н_invoices_tbody_cssРасширеннаяПодсказка" id="153"/>
+									<ContextMenu name="н_invoices_tbody_cssКонтекстноеМеню" id="158"/>
+									<ExtendedTooltip name="н_invoices_tbody_cssРасширеннаяПодсказка" id="159"/>
 								</InputField>
-								<InputField name="н_client_id_regex" id="154">
+								<InputField name="н_client_id_regex" id="160">
 									<DataPath>н_client_id_regex</DataPath>
-									<ContextMenu name="н_client_id_regexКонтекстноеМеню" id="155"/>
-									<ExtendedTooltip name="н_client_id_regexРасширеннаяПодсказка" id="156"/>
+									<ContextMenu name="н_client_id_regexКонтекстноеМеню" id="161"/>
+									<ExtendedTooltip name="н_client_id_regexРасширеннаяПодсказка" id="162"/>
 								</InputField>
-								<InputField name="н_invoice_id_regex" id="157">
+								<InputField name="н_invoice_id_regex" id="163">
 									<DataPath>н_invoice_id_regex</DataPath>
-									<ContextMenu name="н_invoice_id_regexКонтекстноеМеню" id="158"/>
-									<ExtendedTooltip name="н_invoice_id_regexРасширеннаяПодсказка" id="159"/>
+									<ContextMenu name="н_invoice_id_regexКонтекстноеМеню" id="164"/>
+									<ExtendedTooltip name="н_invoice_id_regexРасширеннаяПодсказка" id="165"/>
 								</InputField>
-								<InputField name="н_cabinet_tbody_css" id="160">
+								<InputField name="н_cabinet_tbody_css" id="166">
 									<DataPath>н_cabinet_tbody_css</DataPath>
-									<ContextMenu name="н_cabinet_tbody_cssКонтекстноеМеню" id="161"/>
-									<ExtendedTooltip name="н_cabinet_tbody_cssРасширеннаяПодсказка" id="162"/>
+									<ContextMenu name="н_cabinet_tbody_cssКонтекстноеМеню" id="167"/>
+									<ExtendedTooltip name="н_cabinet_tbody_cssРасширеннаяПодсказка" id="168"/>
 								</InputField>
-								<InputField name="н_cabinet_expected_rows" id="163">
+								<InputField name="н_cabinet_expected_rows" id="169">
 									<DataPath>н_cabinet_expected_rows</DataPath>
-									<ContextMenu name="н_cabinet_expected_rowsКонтекстноеМеню" id="164"/>
-									<ExtendedTooltip name="н_cabinet_expected_rowsРасширеннаяПодсказка" id="165"/>
+									<ContextMenu name="н_cabinet_expected_rowsКонтекстноеМеню" id="170"/>
+									<ExtendedTooltip name="н_cabinet_expected_rowsРасширеннаяПодсказка" id="171"/>
 								</InputField>
-								<InputField name="н_cabinet_name_css" id="166">
+								<InputField name="н_cabinet_name_css" id="172">
 									<DataPath>н_cabinet_name_css</DataPath>
-									<ContextMenu name="н_cabinet_name_cssКонтекстноеМеню" id="167"/>
-									<ExtendedTooltip name="н_cabinet_name_cssРасширеннаяПодсказка" id="168"/>
+									<ContextMenu name="н_cabinet_name_cssКонтекстноеМеню" id="173"/>
+									<ExtendedTooltip name="н_cabinet_name_cssРасширеннаяПодсказка" id="174"/>
 								</InputField>
-								<InputField name="н_cabinet_uid_css" id="169">
+								<InputField name="н_cabinet_uid_css" id="175">
 									<DataPath>н_cabinet_uid_css</DataPath>
-									<ContextMenu name="н_cabinet_uid_cssКонтекстноеМеню" id="170"/>
-									<ExtendedTooltip name="н_cabinet_uid_cssРасширеннаяПодсказка" id="171"/>
+									<ContextMenu name="н_cabinet_uid_cssКонтекстноеМеню" id="176"/>
+									<ExtendedTooltip name="н_cabinet_uid_cssРасширеннаяПодсказка" id="177"/>
 								</InputField>
-								<InputField name="н_firms_css" id="172">
+								<InputField name="н_firms_css" id="178">
 									<DataPath>н_firms_css</DataPath>
-									<ContextMenu name="н_firms_cssКонтекстноеМеню" id="173"/>
-									<ExtendedTooltip name="н_firms_cssРасширеннаяПодсказка" id="174"/>
+									<ContextMenu name="н_firms_cssКонтекстноеМеню" id="179"/>
+									<ExtendedTooltip name="н_firms_cssРасширеннаяПодсказка" id="180"/>
 								</InputField>
-								<InputField name="н_inn_regex" id="175">
+								<InputField name="н_inn_regex" id="181">
 									<DataPath>н_inn_regex</DataPath>
-									<ContextMenu name="н_inn_regexКонтекстноеМеню" id="176"/>
-									<ExtendedTooltip name="н_inn_regexРасширеннаяПодсказка" id="177"/>
+									<ContextMenu name="н_inn_regexКонтекстноеМеню" id="182"/>
+									<ExtendedTooltip name="н_inn_regexРасширеннаяПодсказка" id="183"/>
 								</InputField>
-								<InputField name="н_not_found_text" id="178">
+								<InputField name="н_not_found_text" id="184">
 									<DataPath>н_not_found_text</DataPath>
-									<ContextMenu name="н_not_found_textКонтекстноеМеню" id="179"/>
-									<ExtendedTooltip name="н_not_found_textРасширеннаяПодсказка" id="180"/>
+									<ContextMenu name="н_not_found_textКонтекстноеМеню" id="185"/>
+									<ExtendedTooltip name="н_not_found_textРасширеннаяПодсказка" id="186"/>
 								</InputField>
-								<InputField name="н_test_client_id" id="181">
+								<InputField name="н_test_client_id" id="187">
 									<DataPath>н_test_client_id</DataPath>
-									<ContextMenu name="н_test_client_idКонтекстноеМеню" id="182"/>
-									<ExtendedTooltip name="н_test_client_idРасширеннаяПодсказка" id="183"/>
+									<ContextMenu name="н_test_client_idКонтекстноеМеню" id="188"/>
+									<ExtendedTooltip name="н_test_client_idРасширеннаяПодсказка" id="189"/>
 								</InputField>
 							</ChildItems>
 						</UsualGroup>
-						<UsualGroup name="ГруппаНастроек6" id="184">
+						<UsualGroup name="ГруппаНастроек6" id="190">
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
@@ -446,57 +456,57 @@
 							<Group>Vertical</Group>
 							<Representation>WeakSeparation</Representation>
 							<ShowTitle>true</ShowTitle>
-							<ExtendedTooltip name="ГруппаНастроек6РасширеннаяПодсказка" id="185"/>
+							<ExtendedTooltip name="ГруппаНастроек6РасширеннаяПодсказка" id="191"/>
 							<ChildItems>
-								<InputField name="н_firms_marker" id="186">
+								<InputField name="н_firms_marker" id="192">
 									<DataPath>н_firms_marker</DataPath>
-									<ContextMenu name="н_firms_markerКонтекстноеМеню" id="187"/>
-									<ExtendedTooltip name="н_firms_markerРасширеннаяПодсказка" id="188"/>
+									<ContextMenu name="н_firms_markerКонтекстноеМеню" id="193"/>
+									<ExtendedTooltip name="н_firms_markerРасширеннаяПодсказка" id="194"/>
 								</InputField>
-								<InputField name="н_inv_col_number" id="189">
+								<InputField name="н_inv_col_number" id="195">
 									<DataPath>н_inv_col_number</DataPath>
-									<ContextMenu name="н_inv_col_numberКонтекстноеМеню" id="190"/>
-									<ExtendedTooltip name="н_inv_col_numberРасширеннаяПодсказка" id="191"/>
+									<ContextMenu name="н_inv_col_numberКонтекстноеМеню" id="196"/>
+									<ExtendedTooltip name="н_inv_col_numberРасширеннаяПодсказка" id="197"/>
 								</InputField>
-								<InputField name="н_inv_col_date" id="192">
+								<InputField name="н_inv_col_date" id="198">
 									<DataPath>н_inv_col_date</DataPath>
-									<ContextMenu name="н_inv_col_dateКонтекстноеМеню" id="193"/>
-									<ExtendedTooltip name="н_inv_col_dateРасширеннаяПодсказка" id="194"/>
+									<ContextMenu name="н_inv_col_dateКонтекстноеМеню" id="199"/>
+									<ExtendedTooltip name="н_inv_col_dateРасширеннаяПодсказка" id="200"/>
 								</InputField>
-								<InputField name="н_inv_col_paid" id="195">
+								<InputField name="н_inv_col_paid" id="201">
 									<DataPath>н_inv_col_paid</DataPath>
-									<ContextMenu name="н_inv_col_paidКонтекстноеМеню" id="196"/>
-									<ExtendedTooltip name="н_inv_col_paidРасширеннаяПодсказка" id="197"/>
+									<ContextMenu name="н_inv_col_paidКонтекстноеМеню" id="202"/>
+									<ExtendedTooltip name="н_inv_col_paidРасширеннаяПодсказка" id="203"/>
 								</InputField>
-								<InputField name="н_inv_col_inn" id="198">
+								<InputField name="н_inv_col_inn" id="204">
 									<DataPath>н_inv_col_inn</DataPath>
-									<ContextMenu name="н_inv_col_innКонтекстноеМеню" id="199"/>
-									<ExtendedTooltip name="н_inv_col_innРасширеннаяПодсказка" id="200"/>
+									<ContextMenu name="н_inv_col_innКонтекстноеМеню" id="205"/>
+									<ExtendedTooltip name="н_inv_col_innРасширеннаяПодсказка" id="206"/>
 								</InputField>
-								<InputField name="н_inv_col_period" id="201">
+								<InputField name="н_inv_col_period" id="207">
 									<DataPath>н_inv_col_period</DataPath>
-									<ContextMenu name="н_inv_col_periodКонтекстноеМеню" id="202"/>
-									<ExtendedTooltip name="н_inv_col_periodРасширеннаяПодсказка" id="203"/>
+									<ContextMenu name="н_inv_col_periodКонтекстноеМеню" id="208"/>
+									<ExtendedTooltip name="н_inv_col_periodРасширеннаяПодсказка" id="209"/>
 								</InputField>
-								<InputField name="н_inv_col_status" id="204">
+								<InputField name="н_inv_col_status" id="210">
 									<DataPath>н_inv_col_status</DataPath>
-									<ContextMenu name="н_inv_col_statusКонтекстноеМеню" id="205"/>
-									<ExtendedTooltip name="н_inv_col_statusРасширеннаяПодсказка" id="206"/>
+									<ContextMenu name="н_inv_col_statusКонтекстноеМеню" id="211"/>
+									<ExtendedTooltip name="н_inv_col_statusРасширеннаяПодсказка" id="212"/>
 								</InputField>
-								<InputField name="н_inv_col_sum" id="207">
+								<InputField name="н_inv_col_sum" id="213">
 									<DataPath>н_inv_col_sum</DataPath>
-									<ContextMenu name="н_inv_col_sumКонтекстноеМеню" id="208"/>
-									<ExtendedTooltip name="н_inv_col_sumРасширеннаяПодсказка" id="209"/>
+									<ContextMenu name="н_inv_col_sumКонтекстноеМеню" id="214"/>
+									<ExtendedTooltip name="н_inv_col_sumРасширеннаяПодсказка" id="215"/>
 								</InputField>
-								<InputField name="н_kzt_rate" id="210">
+								<InputField name="н_kzt_rate" id="216">
 									<DataPath>н_kzt_rate</DataPath>
-									<ContextMenu name="н_kzt_rateКонтекстноеМеню" id="211"/>
-									<ExtendedTooltip name="н_kzt_rateРасширеннаяПодсказка" id="212"/>
+									<ContextMenu name="н_kzt_rateКонтекстноеМеню" id="217"/>
+									<ExtendedTooltip name="н_kzt_rateРасширеннаяПодсказка" id="218"/>
 								</InputField>
-								<InputField name="н_portion_size" id="213">
+								<InputField name="н_portion_size" id="219">
 									<DataPath>н_portion_size</DataPath>
-									<ContextMenu name="н_portion_sizeКонтекстноеМеню" id="214"/>
-									<ExtendedTooltip name="н_portion_sizeРасширеннаяПодсказка" id="215"/>
+									<ContextMenu name="н_portion_sizeКонтекстноеМеню" id="220"/>
+									<ExtendedTooltip name="н_portion_sizeРасширеннаяПодсказка" id="221"/>
 								</InputField>
 							</ChildItems>
 						</UsualGroup>
@@ -847,7 +857,39 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_driver_path" id="26">
+		<Attribute name="н_browser_start_attempts" id="26">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Попыток запустить браузер</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_browser_start_wait" id="27">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пауза между попытками запуска браузера, с</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_driver_path" id="28">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -862,7 +904,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_browser_binary" id="27">
+		<Attribute name="н_browser_binary" id="29">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -877,7 +919,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_login_timeout" id="28">
+		<Attribute name="н_login_timeout" id="30">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -893,7 +935,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_login_pause" id="29">
+		<Attribute name="н_login_pause" id="31">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -909,7 +951,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_page_timeout" id="30">
+		<Attribute name="н_page_timeout" id="32">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -925,7 +967,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_stable_seconds" id="31">
+		<Attribute name="н_stable_seconds" id="33">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -941,7 +983,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_cabinet_timeout" id="32">
+		<Attribute name="н_cabinet_timeout" id="34">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -957,7 +999,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_cabinet_pause" id="33">
+		<Attribute name="н_cabinet_pause" id="35">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -973,7 +1015,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_page_retries" id="34">
+		<Attribute name="н_page_retries" id="36">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -989,7 +1031,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_retry_pause" id="35">
+		<Attribute name="н_retry_pause" id="37">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1005,7 +1047,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_start_timeout" id="36">
+		<Attribute name="н_start_timeout" id="38">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1021,7 +1063,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_heartbeat_timeout" id="37">
+		<Attribute name="н_heartbeat_timeout" id="39">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1037,7 +1079,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_invoices_tbody_css" id="38">
+		<Attribute name="н_invoices_tbody_css" id="40">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1052,7 +1094,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_client_id_regex" id="39">
+		<Attribute name="н_client_id_regex" id="41">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1067,7 +1109,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_invoice_id_regex" id="40">
+		<Attribute name="н_invoice_id_regex" id="42">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1082,7 +1124,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_cabinet_tbody_css" id="41">
+		<Attribute name="н_cabinet_tbody_css" id="43">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1097,7 +1139,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_cabinet_expected_rows" id="42">
+		<Attribute name="н_cabinet_expected_rows" id="44">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1113,7 +1155,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_cabinet_name_css" id="43">
+		<Attribute name="н_cabinet_name_css" id="45">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1128,7 +1170,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_cabinet_uid_css" id="44">
+		<Attribute name="н_cabinet_uid_css" id="46">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1143,7 +1185,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_firms_css" id="45">
+		<Attribute name="н_firms_css" id="47">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1158,7 +1200,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_inn_regex" id="46">
+		<Attribute name="н_inn_regex" id="48">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1173,7 +1215,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_not_found_text" id="47">
+		<Attribute name="н_not_found_text" id="49">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1188,7 +1230,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_test_client_id" id="48">
+		<Attribute name="н_test_client_id" id="50">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1203,7 +1245,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_firms_marker" id="49">
+		<Attribute name="н_firms_marker" id="51">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1218,7 +1260,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_inv_col_number" id="50">
+		<Attribute name="н_inv_col_number" id="52">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1234,7 +1276,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_inv_col_date" id="51">
+		<Attribute name="н_inv_col_date" id="53">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1250,7 +1292,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_inv_col_paid" id="52">
+		<Attribute name="н_inv_col_paid" id="54">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1266,7 +1308,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_inv_col_inn" id="53">
+		<Attribute name="н_inv_col_inn" id="55">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1282,7 +1324,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_inv_col_period" id="54">
+		<Attribute name="н_inv_col_period" id="56">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1298,7 +1340,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_inv_col_status" id="55">
+		<Attribute name="н_inv_col_status" id="57">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1314,7 +1356,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_inv_col_sum" id="56">
+		<Attribute name="н_inv_col_sum" id="58">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1330,7 +1372,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_kzt_rate" id="57">
+		<Attribute name="н_kzt_rate" id="59">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -1346,7 +1388,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="н_portion_size" id="58">
+		<Attribute name="н_portion_size" id="60">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
