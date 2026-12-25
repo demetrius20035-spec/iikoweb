@@ -212,16 +212,51 @@ class IikoCollector
   # ---------------------------------------------- браузер и вход
 
   def start_browser
+    headless = truthy?(@cfg['headless'])
+    begin
+      launch_browser(headless)
+    rescue StandardError => e
+      log("Браузер не запустился: #{e.class}: #{e.message}")
+      log_environment
+      raise if headless
+      # Под служебной учёткой сервера 1С Firefox с окном часто сразу закрывается («unexpectedly closed with status 0»).
+      log('Пробую ещё раз без окна (headless). Если так работает — включите «Браузер без окна» в настройках.')
+      launch_browser(true)
+    end
+    @pages_since_start = 0
+  end
+
+  def launch_browser(headless)
     opts = {}
-    opts[:headless] = true if truthy?(@cfg['headless'])
+    opts[:headless] = true if headless
     unless @cfg['browser_binary'].to_s.empty?
       opts[:options] = { binary: @cfg['browser_binary'] }
       opts[:options][:args] = ['--no-sandbox'] if @cfg['browser'].to_s == 'chrome'
     end
-    opts[:service] = { path: @cfg['driver_path'] } unless @cfg['driver_path'].to_s.empty?
-    log("Запуск браузера #{@cfg['browser']}#{opts[:headless] ? ' (без окна)' : ''}")
-    @browser = Watir::Browser.new(@cfg['browser'].to_s.to_sym, **opts)
-    @pages_since_start = 0
+    service = {}
+    service[:path] = @cfg['driver_path'] unless @cfg['driver_path'].to_s.empty?
+    service[:log] = File.join(@run_dir, "driver_#{@mode}.log") # журнал geckodriver/chromedriver для разбора сбоев
+    opts[:service] = service
+    log("Запуск браузера #{@cfg['browser']}#{headless ? ' (без окна)' : ''}, журнал драйвера: #{service[:log]}")
+    begin
+      @browser = Watir::Browser.new(@cfg['browser'].to_s.to_sym, **opts)
+    rescue ArgumentError => e
+      raise unless e.message.include?('log')
+      # старые версии selenium не умеют писать журнал драйвера — запускаем без него
+      service.delete(:log)
+      opts.delete(:service) if service.empty?
+      @browser = Watir::Browser.new(@cfg['browser'].to_s.to_sym, **opts)
+    end
+  end
+
+  def log_environment
+    log("  ruby #{RUBY_VERSION}, watir #{defined?(Watir::VERSION) ? Watir::VERSION : '?'}, " \
+        "selenium-webdriver #{defined?(Selenium::WebDriver::VERSION) ? Selenium::WebDriver::VERSION : '?'}")
+    log("  пользователь Windows: #{ENV['USERDOMAIN']}\\#{ENV['USERNAME']}, профиль: #{ENV['USERPROFILE']}, TEMP: #{ENV['TEMP']}")
+    log("  browser_binary: #{@cfg['browser_binary'].to_s.empty? ? '(авто)' : @cfg['browser_binary']}, " \
+        "driver_path: #{@cfg['driver_path'].to_s.empty? ? '(авто)' : @cfg['driver_path']}")
+  rescue StandardError
+    nil
   end
 
   def close_browser
