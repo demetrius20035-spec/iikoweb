@@ -6,6 +6,505 @@
 		<Event name="BeforeClose">ПередЗакрытием</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
 	</Events>
+	<ChildItems>
+		<Pages name="Страницы" id="1">
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="2"/>
+			<ChildItems>
+				<Page name="СтраницаЗапуск" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Запуск</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="СтраницаЗапускРасширеннаяПодсказка" id="4"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаПериод" id="5">
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПериодРасширеннаяПодсказка" id="6"/>
+							<ChildItems>
+								<InputField name="ДатаС" id="7">
+									<DataPath>ДатаС</DataPath>
+									<ContextMenu name="ДатаСКонтекстноеМеню" id="8"/>
+									<ExtendedTooltip name="ДатаСРасширеннаяПодсказка" id="9"/>
+								</InputField>
+								<InputField name="ДатаПо" id="10">
+									<DataPath>ДатаПо</DataPath>
+									<ContextMenu name="ДатаПоКонтекстноеМеню" id="11"/>
+									<ExtendedTooltip name="ДатаПоРасширеннаяПодсказка" id="12"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаШаги" id="13">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Что делать</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Representation>WeakSeparation</Representation>
+							<ShowTitle>true</ShowTitle>
+							<ExtendedTooltip name="ГруппаШагиРасширеннаяПодсказка" id="14"/>
+							<ChildItems>
+								<CheckBoxField name="ЗагружатьКабинеты" id="15">
+									<DataPath>ЗагружатьКабинеты</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ЗагружатьКабинетыКонтекстноеМеню" id="16"/>
+									<ExtendedTooltip name="ЗагружатьКабинетыРасширеннаяПодсказка" id="17"/>
+								</CheckBoxField>
+								<CheckBoxField name="ОбновлятьИзвестныеКабинеты" id="18">
+									<DataPath>ОбновлятьИзвестныеКабинеты</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ОбновлятьИзвестныеКабинетыКонтекстноеМеню" id="19"/>
+									<ExtendedTooltip name="ОбновлятьИзвестныеКабинетыРасширеннаяПодсказка" id="20"/>
+								</CheckBoxField>
+								<CheckBoxField name="ЗагружатьЮЛ" id="21">
+									<DataPath>ЗагружатьЮЛ</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ЗагружатьЮЛКонтекстноеМеню" id="22"/>
+									<ExtendedTooltip name="ЗагружатьЮЛРасширеннаяПодсказка" id="23"/>
+								</CheckBoxField>
+								<CheckBoxField name="ЮЛПоВсемКабинетам" id="24">
+									<DataPath>ЮЛПоВсемКабинетам</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ЮЛПоВсемКабинетамКонтекстноеМеню" id="25"/>
+									<ExtendedTooltip name="ЮЛПоВсемКабинетамРасширеннаяПодсказка" id="26"/>
+								</CheckBoxField>
+								<CheckBoxField name="СоздаватьДокументСчетов" id="27">
+									<DataPath>СоздаватьДокументСчетов</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="СоздаватьДокументСчетовКонтекстноеМеню" id="28"/>
+									<ExtendedTooltip name="СоздаватьДокументСчетовРасширеннаяПодсказка" id="29"/>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаКнопкиЗапуска" id="30">
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаКнопкиЗапускаРасширеннаяПодсказка" id="31"/>
+							<ChildItems>
+								<Button name="КнопкаЗапустить" id="32">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.Запустить</CommandName>
+									<ExtendedTooltip name="КнопкаЗапуститьРасширеннаяПодсказка" id="33"/>
+								</Button>
+								<Button name="КнопкаПродолжитьПоследний" id="34">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ПродолжитьПоследний</CommandName>
+									<ExtendedTooltip name="КнопкаПродолжитьПоследнийРасширеннаяПодсказка" id="35"/>
+								</Button>
+								<Button name="КнопкаОстановить" id="36">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.Остановить</CommandName>
+									<ExtendedTooltip name="КнопкаОстановитьРасширеннаяПодсказка" id="37"/>
+								</Button>
+								<Button name="КнопкаПроверитьВход" id="38">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ПроверитьВход</CommandName>
+									<ExtendedTooltip name="КнопкаПроверитьВходРасширеннаяПодсказка" id="39"/>
+								</Button>
+								<Button name="КнопкаОчиститьЖурнал" id="40">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ОчиститьЖурнал</CommandName>
+									<ExtendedTooltip name="КнопкаОчиститьЖурналРасширеннаяПодсказка" id="41"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="СостояниеЗапуска" id="42">
+							<DataPath>СостояниеЗапуска</DataPath>
+							<ContextMenu name="СостояниеЗапускаКонтекстноеМеню" id="43"/>
+							<ExtendedTooltip name="СостояниеЗапускаРасширеннаяПодсказка" id="44"/>
+						</InputField>
+						<InputField name="Журнал" id="45">
+							<DataPath>Журнал</DataPath>
+							<ContextMenu name="ЖурналКонтекстноеМеню" id="46"/>
+							<ExtendedTooltip name="ЖурналРасширеннаяПодсказка" id="47"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаНастройки" id="48">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройки iiko</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="СтраницаНастройкиРасширеннаяПодсказка" id="49"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаКаталог" id="50">
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаКаталогРасширеннаяПодсказка" id="51"/>
+							<ChildItems>
+								<InputField name="КаталогРаботы" id="52">
+									<DataPath>КаталогРаботы</DataPath>
+									<ContextMenu name="КаталогРаботыКонтекстноеМеню" id="53"/>
+									<ExtendedTooltip name="КаталогРаботыРасширеннаяПодсказка" id="54"/>
+									<Events>
+										<Event name="OnChange">КаталогРаботыПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаКнопкиНастроек" id="55">
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаКнопкиНастроекРасширеннаяПодсказка" id="56"/>
+							<ChildItems>
+								<Button name="КнопкаСохранитьНастройки" id="57">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.СохранитьНастройки</CommandName>
+									<ExtendedTooltip name="КнопкаСохранитьНастройкиРасширеннаяПодсказка" id="58"/>
+								</Button>
+								<Button name="КнопкаПеречитатьНастройки" id="59">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ПеречитатьНастройки</CommandName>
+									<ExtendedTooltip name="КнопкаПеречитатьНастройкиРасширеннаяПодсказка" id="60"/>
+								</Button>
+								<Button name="КнопкаНастройкиПоУмолчаниюКоманда" id="61">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.НастройкиПоУмолчаниюКоманда</CommandName>
+									<ExtendedTooltip name="КнопкаНастройкиПоУмолчаниюКомандаРасширеннаяПодсказка" id="62"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаНастроек1" id="63">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Вход в кабинет iiko</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Representation>WeakSeparation</Representation>
+							<ShowTitle>true</ShowTitle>
+							<ExtendedTooltip name="ГруппаНастроек1РасширеннаяПодсказка" id="64"/>
+							<ChildItems>
+								<InputField name="н_login_url" id="65">
+									<DataPath>н_login_url</DataPath>
+									<ContextMenu name="н_login_urlКонтекстноеМеню" id="66"/>
+									<ExtendedTooltip name="н_login_urlРасширеннаяПодсказка" id="67"/>
+								</InputField>
+								<InputField name="н_username" id="68">
+									<DataPath>н_username</DataPath>
+									<ContextMenu name="н_usernameКонтекстноеМеню" id="69"/>
+									<ExtendedTooltip name="н_usernameРасширеннаяПодсказка" id="70"/>
+								</InputField>
+								<InputField name="н_password" id="71">
+									<DataPath>н_password</DataPath>
+									<ContextMenu name="н_passwordКонтекстноеМеню" id="72"/>
+									<ExtendedTooltip name="н_passwordРасширеннаяПодсказка" id="73"/>
+								</InputField>
+								<InputField name="н_login_user_field" id="74">
+									<DataPath>н_login_user_field</DataPath>
+									<ContextMenu name="н_login_user_fieldКонтекстноеМеню" id="75"/>
+									<ExtendedTooltip name="н_login_user_fieldРасширеннаяПодсказка" id="76"/>
+								</InputField>
+								<InputField name="н_login_password_field" id="77">
+									<DataPath>н_login_password_field</DataPath>
+									<ContextMenu name="н_login_password_fieldКонтекстноеМеню" id="78"/>
+									<ExtendedTooltip name="н_login_password_fieldРасширеннаяПодсказка" id="79"/>
+								</InputField>
+								<InputField name="н_login_click_css" id="80">
+									<DataPath>н_login_click_css</DataPath>
+									<ContextMenu name="н_login_click_cssКонтекстноеМеню" id="81"/>
+									<ExtendedTooltip name="н_login_click_cssРасширеннаяПодсказка" id="82"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаНастроек2" id="83">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Адреса страниц iiko</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Representation>WeakSeparation</Representation>
+							<ShowTitle>true</ShowTitle>
+							<ExtendedTooltip name="ГруппаНастроек2РасширеннаяПодсказка" id="84"/>
+							<ChildItems>
+								<InputField name="н_invoices_url" id="85">
+									<DataPath>н_invoices_url</DataPath>
+									<ContextMenu name="н_invoices_urlКонтекстноеМеню" id="86"/>
+									<ExtendedTooltip name="н_invoices_urlРасширеннаяПодсказка" id="87"/>
+								</InputField>
+								<InputField name="н_cabinet_url" id="88">
+									<DataPath>н_cabinet_url</DataPath>
+									<ContextMenu name="н_cabinet_urlКонтекстноеМеню" id="89"/>
+									<ExtendedTooltip name="н_cabinet_urlРасширеннаяПодсказка" id="90"/>
+								</InputField>
+								<InputField name="н_firms_url" id="91">
+									<DataPath>н_firms_url</DataPath>
+									<ContextMenu name="н_firms_urlКонтекстноеМеню" id="92"/>
+									<ExtendedTooltip name="н_firms_urlРасширеннаяПодсказка" id="93"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаНастроек3" id="94">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ruby и браузер</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Representation>WeakSeparation</Representation>
+							<ShowTitle>true</ShowTitle>
+							<ExtendedTooltip name="ГруппаНастроек3РасширеннаяПодсказка" id="95"/>
+							<ChildItems>
+								<InputField name="н_ruby_exe" id="96">
+									<DataPath>н_ruby_exe</DataPath>
+									<ContextMenu name="н_ruby_exeКонтекстноеМеню" id="97"/>
+									<ExtendedTooltip name="н_ruby_exeРасширеннаяПодсказка" id="98"/>
+								</InputField>
+								<InputField name="н_ruby_script" id="99">
+									<DataPath>н_ruby_script</DataPath>
+									<ContextMenu name="н_ruby_scriptКонтекстноеМеню" id="100"/>
+									<ExtendedTooltip name="н_ruby_scriptРасширеннаяПодсказка" id="101"/>
+								</InputField>
+								<InputField name="н_browser" id="102">
+									<DataPath>н_browser</DataPath>
+									<ContextMenu name="н_browserКонтекстноеМеню" id="103"/>
+									<ExtendedTooltip name="н_browserРасширеннаяПодсказка" id="104"/>
+								</InputField>
+								<CheckBoxField name="н_headless" id="105">
+									<DataPath>н_headless</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="н_headlessКонтекстноеМеню" id="106"/>
+									<ExtendedTooltip name="н_headlessРасширеннаяПодсказка" id="107"/>
+								</CheckBoxField>
+								<InputField name="н_browser_restart_every" id="108">
+									<DataPath>н_browser_restart_every</DataPath>
+									<ContextMenu name="н_browser_restart_everyКонтекстноеМеню" id="109"/>
+									<ExtendedTooltip name="н_browser_restart_everyРасширеннаяПодсказка" id="110"/>
+								</InputField>
+								<InputField name="н_driver_path" id="111">
+									<DataPath>н_driver_path</DataPath>
+									<ContextMenu name="н_driver_pathКонтекстноеМеню" id="112"/>
+									<ExtendedTooltip name="н_driver_pathРасширеннаяПодсказка" id="113"/>
+								</InputField>
+								<InputField name="н_browser_binary" id="114">
+									<DataPath>н_browser_binary</DataPath>
+									<ContextMenu name="н_browser_binaryКонтекстноеМеню" id="115"/>
+									<ExtendedTooltip name="н_browser_binaryРасширеннаяПодсказка" id="116"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаНастроек4" id="117">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ожидания, секунды</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Representation>WeakSeparation</Representation>
+							<ShowTitle>true</ShowTitle>
+							<ExtendedTooltip name="ГруппаНастроек4РасширеннаяПодсказка" id="118"/>
+							<ChildItems>
+								<InputField name="н_login_timeout" id="119">
+									<DataPath>н_login_timeout</DataPath>
+									<ContextMenu name="н_login_timeoutКонтекстноеМеню" id="120"/>
+									<ExtendedTooltip name="н_login_timeoutРасширеннаяПодсказка" id="121"/>
+								</InputField>
+								<InputField name="н_login_pause" id="122">
+									<DataPath>н_login_pause</DataPath>
+									<ContextMenu name="н_login_pauseКонтекстноеМеню" id="123"/>
+									<ExtendedTooltip name="н_login_pauseРасширеннаяПодсказка" id="124"/>
+								</InputField>
+								<InputField name="н_page_timeout" id="125">
+									<DataPath>н_page_timeout</DataPath>
+									<ContextMenu name="н_page_timeoutКонтекстноеМеню" id="126"/>
+									<ExtendedTooltip name="н_page_timeoutРасширеннаяПодсказка" id="127"/>
+								</InputField>
+								<InputField name="н_stable_seconds" id="128">
+									<DataPath>н_stable_seconds</DataPath>
+									<ContextMenu name="н_stable_secondsКонтекстноеМеню" id="129"/>
+									<ExtendedTooltip name="н_stable_secondsРасширеннаяПодсказка" id="130"/>
+								</InputField>
+								<InputField name="н_cabinet_timeout" id="131">
+									<DataPath>н_cabinet_timeout</DataPath>
+									<ContextMenu name="н_cabinet_timeoutКонтекстноеМеню" id="132"/>
+									<ExtendedTooltip name="н_cabinet_timeoutРасширеннаяПодсказка" id="133"/>
+								</InputField>
+								<InputField name="н_cabinet_pause" id="134">
+									<DataPath>н_cabinet_pause</DataPath>
+									<ContextMenu name="н_cabinet_pauseКонтекстноеМеню" id="135"/>
+									<ExtendedTooltip name="н_cabinet_pauseРасширеннаяПодсказка" id="136"/>
+								</InputField>
+								<InputField name="н_page_retries" id="137">
+									<DataPath>н_page_retries</DataPath>
+									<ContextMenu name="н_page_retriesКонтекстноеМеню" id="138"/>
+									<ExtendedTooltip name="н_page_retriesРасширеннаяПодсказка" id="139"/>
+								</InputField>
+								<InputField name="н_retry_pause" id="140">
+									<DataPath>н_retry_pause</DataPath>
+									<ContextMenu name="н_retry_pauseКонтекстноеМеню" id="141"/>
+									<ExtendedTooltip name="н_retry_pauseРасширеннаяПодсказка" id="142"/>
+								</InputField>
+								<InputField name="н_start_timeout" id="143">
+									<DataPath>н_start_timeout</DataPath>
+									<ContextMenu name="н_start_timeoutКонтекстноеМеню" id="144"/>
+									<ExtendedTooltip name="н_start_timeoutРасширеннаяПодсказка" id="145"/>
+								</InputField>
+								<InputField name="н_heartbeat_timeout" id="146">
+									<DataPath>н_heartbeat_timeout</DataPath>
+									<ContextMenu name="н_heartbeat_timeoutКонтекстноеМеню" id="147"/>
+									<ExtendedTooltip name="н_heartbeat_timeoutРасширеннаяПодсказка" id="148"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаНастроек5" id="149">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Разметка страниц (на случай, если iiko поменяет вёрстку)</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Representation>WeakSeparation</Representation>
+							<ShowTitle>true</ShowTitle>
+							<ExtendedTooltip name="ГруппаНастроек5РасширеннаяПодсказка" id="150"/>
+							<ChildItems>
+								<InputField name="н_invoices_tbody_css" id="151">
+									<DataPath>н_invoices_tbody_css</DataPath>
+									<ContextMenu name="н_invoices_tbody_cssКонтекстноеМеню" id="152"/>
+									<ExtendedTooltip name="н_invoices_tbody_cssРасширеннаяПодсказка" id="153"/>
+								</InputField>
+								<InputField name="н_client_id_regex" id="154">
+									<DataPath>н_client_id_regex</DataPath>
+									<ContextMenu name="н_client_id_regexКонтекстноеМеню" id="155"/>
+									<ExtendedTooltip name="н_client_id_regexРасширеннаяПодсказка" id="156"/>
+								</InputField>
+								<InputField name="н_invoice_id_regex" id="157">
+									<DataPath>н_invoice_id_regex</DataPath>
+									<ContextMenu name="н_invoice_id_regexКонтекстноеМеню" id="158"/>
+									<ExtendedTooltip name="н_invoice_id_regexРасширеннаяПодсказка" id="159"/>
+								</InputField>
+								<InputField name="н_cabinet_tbody_css" id="160">
+									<DataPath>н_cabinet_tbody_css</DataPath>
+									<ContextMenu name="н_cabinet_tbody_cssКонтекстноеМеню" id="161"/>
+									<ExtendedTooltip name="н_cabinet_tbody_cssРасширеннаяПодсказка" id="162"/>
+								</InputField>
+								<InputField name="н_cabinet_expected_rows" id="163">
+									<DataPath>н_cabinet_expected_rows</DataPath>
+									<ContextMenu name="н_cabinet_expected_rowsКонтекстноеМеню" id="164"/>
+									<ExtendedTooltip name="н_cabinet_expected_rowsРасширеннаяПодсказка" id="165"/>
+								</InputField>
+								<InputField name="н_cabinet_name_css" id="166">
+									<DataPath>н_cabinet_name_css</DataPath>
+									<ContextMenu name="н_cabinet_name_cssКонтекстноеМеню" id="167"/>
+									<ExtendedTooltip name="н_cabinet_name_cssРасширеннаяПодсказка" id="168"/>
+								</InputField>
+								<InputField name="н_cabinet_uid_css" id="169">
+									<DataPath>н_cabinet_uid_css</DataPath>
+									<ContextMenu name="н_cabinet_uid_cssКонтекстноеМеню" id="170"/>
+									<ExtendedTooltip name="н_cabinet_uid_cssРасширеннаяПодсказка" id="171"/>
+								</InputField>
+								<InputField name="н_firms_css" id="172">
+									<DataPath>н_firms_css</DataPath>
+									<ContextMenu name="н_firms_cssКонтекстноеМеню" id="173"/>
+									<ExtendedTooltip name="н_firms_cssРасширеннаяПодсказка" id="174"/>
+								</InputField>
+								<InputField name="н_inn_regex" id="175">
+									<DataPath>н_inn_regex</DataPath>
+									<ContextMenu name="н_inn_regexКонтекстноеМеню" id="176"/>
+									<ExtendedTooltip name="н_inn_regexРасширеннаяПодсказка" id="177"/>
+								</InputField>
+								<InputField name="н_not_found_text" id="178">
+									<DataPath>н_not_found_text</DataPath>
+									<ContextMenu name="н_not_found_textКонтекстноеМеню" id="179"/>
+									<ExtendedTooltip name="н_not_found_textРасширеннаяПодсказка" id="180"/>
+								</InputField>
+								<InputField name="н_test_client_id" id="181">
+									<DataPath>н_test_client_id</DataPath>
+									<ContextMenu name="н_test_client_idКонтекстноеМеню" id="182"/>
+									<ExtendedTooltip name="н_test_client_idРасширеннаяПодсказка" id="183"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаНастроек6" id="184">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Разбор данных в 1С</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Representation>WeakSeparation</Representation>
+							<ShowTitle>true</ShowTitle>
+							<ExtendedTooltip name="ГруппаНастроек6РасширеннаяПодсказка" id="185"/>
+							<ChildItems>
+								<InputField name="н_firms_marker" id="186">
+									<DataPath>н_firms_marker</DataPath>
+									<ContextMenu name="н_firms_markerКонтекстноеМеню" id="187"/>
+									<ExtendedTooltip name="н_firms_markerРасширеннаяПодсказка" id="188"/>
+								</InputField>
+								<InputField name="н_inv_col_number" id="189">
+									<DataPath>н_inv_col_number</DataPath>
+									<ContextMenu name="н_inv_col_numberКонтекстноеМеню" id="190"/>
+									<ExtendedTooltip name="н_inv_col_numberРасширеннаяПодсказка" id="191"/>
+								</InputField>
+								<InputField name="н_inv_col_date" id="192">
+									<DataPath>н_inv_col_date</DataPath>
+									<ContextMenu name="н_inv_col_dateКонтекстноеМеню" id="193"/>
+									<ExtendedTooltip name="н_inv_col_dateРасширеннаяПодсказка" id="194"/>
+								</InputField>
+								<InputField name="н_inv_col_paid" id="195">
+									<DataPath>н_inv_col_paid</DataPath>
+									<ContextMenu name="н_inv_col_paidКонтекстноеМеню" id="196"/>
+									<ExtendedTooltip name="н_inv_col_paidРасширеннаяПодсказка" id="197"/>
+								</InputField>
+								<InputField name="н_inv_col_inn" id="198">
+									<DataPath>н_inv_col_inn</DataPath>
+									<ContextMenu name="н_inv_col_innКонтекстноеМеню" id="199"/>
+									<ExtendedTooltip name="н_inv_col_innРасширеннаяПодсказка" id="200"/>
+								</InputField>
+								<InputField name="н_inv_col_period" id="201">
+									<DataPath>н_inv_col_period</DataPath>
+									<ContextMenu name="н_inv_col_periodКонтекстноеМеню" id="202"/>
+									<ExtendedTooltip name="н_inv_col_periodРасширеннаяПодсказка" id="203"/>
+								</InputField>
+								<InputField name="н_inv_col_status" id="204">
+									<DataPath>н_inv_col_status</DataPath>
+									<ContextMenu name="н_inv_col_statusКонтекстноеМеню" id="205"/>
+									<ExtendedTooltip name="н_inv_col_statusРасширеннаяПодсказка" id="206"/>
+								</InputField>
+								<InputField name="н_inv_col_sum" id="207">
+									<DataPath>н_inv_col_sum</DataPath>
+									<ContextMenu name="н_inv_col_sumКонтекстноеМеню" id="208"/>
+									<ExtendedTooltip name="н_inv_col_sumРасширеннаяПодсказка" id="209"/>
+								</InputField>
+								<InputField name="н_kzt_rate" id="210">
+									<DataPath>н_kzt_rate</DataPath>
+									<ContextMenu name="н_kzt_rateКонтекстноеМеню" id="211"/>
+									<ExtendedTooltip name="н_kzt_rateРасширеннаяПодсказка" id="212"/>
+								</InputField>
+								<InputField name="н_portion_size" id="213">
+									<DataPath>н_portion_size</DataPath>
+									<ContextMenu name="н_portion_sizeКонтекстноеМеню" id="214"/>
+									<ExtendedTooltip name="н_portion_sizeРасширеннаяПодсказка" id="215"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
 	<Attributes>
 		<Attribute name="Объект" id="1">
 			<Type>
@@ -13,5 +512,977 @@
 			</Type>
 			<MainAttribute>true</MainAttribute>
 		</Attribute>
+		<Attribute name="КаталогРаботы" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рабочий каталог на сервере 1С</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ДатаС" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счета с</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ДатаПо" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>по</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗагружатьКабинеты" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить новые кабинеты (бывшие iikoWatir31/32 + «Заполнить справочник из маленькой таблицы»)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОбновлятьИзвестныеКабинеты" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>      ↳ также перечитать уже известные кабинеты из счетов периода</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗагружатьЮЛ" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить регистр ЮЛ (бывшие «Заполнить регистр ЮЛ2» + iikoWatir4)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЮЛПоВсемКабинетам" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>      ↳ по ВСЕМ кабинетам справочника (долго, как было раньше)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СоздаватьДокументСчетов" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать документ «Счета IIKO» (бывшие iikoWatir5 + «Заполнить регистр счетов»)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СостояниеЗапуска" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Состояние</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Журнал" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Журнал</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_login_url" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страница входа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_username" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Логин</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_password" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пароль</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_login_user_field" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поле логина (атрибут name)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_login_password_field" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поле пароля (атрибут name)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_login_click_css" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Кнопка перед вводом логина (CSS)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_invoices_url" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список счетов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_cabinet_url" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Карточка кабинета</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_firms_url" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Юр. лица кабинета</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_ruby_exe" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Путь к ruby.exe</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_ruby_script" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Путь к iiko.rb</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_browser" id="23">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Браузер (firefox / chrome)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_headless" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Браузер без окна (headless)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="н_browser_restart_every" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перезапускать браузер каждые N страниц</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_driver_path" id="26">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Путь к geckodriver/chromedriver</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_browser_binary" id="27">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Путь к firefox.exe</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_login_timeout" id="28">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ожидание формы входа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_login_pause" id="29">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пауза после входа</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_page_timeout" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ожидание списка счетов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_stable_seconds" id="31">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таблица считается загруженной, если не растёт N с</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_cabinet_timeout" id="32">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ожидание таблицы в кабинете</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_cabinet_pause" id="33">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пауза после открытия кабинета</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_page_retries" id="34">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Попыток открыть страницу</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_retry_pause" id="35">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пауза между попытками</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_start_timeout" id="36">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>1С: ждать старта скрипта</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_heartbeat_timeout" id="37">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>1С: скрипт завис, если молчит N с</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_invoices_tbody_css" id="38">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таблица счетов (CSS)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_client_id_regex" id="39">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>client_id из ссылки (регулярное выражение)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_invoice_id_regex" id="40">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>invoice_id из ссылки (регулярное выражение)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_cabinet_tbody_css" id="41">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таблица в кабинете (CSS)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_cabinet_expected_rows" id="42">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Строк в таблице кабинета</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_cabinet_name_css" id="43">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Название кабинета (CSS)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_cabinet_uid_css" id="44">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>UID кабинета (CSS)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_firms_css" id="45">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Блок юр. лиц (CSS)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_inn_regex" id="46">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ИНН в блоке юр. лиц (регулярное выражение)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_not_found_text" id="47">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Текст «кабинет не найден»</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_test_client_id" id="48">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>client_id для «Проверить вход»</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_firms_marker" id="49">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Признак «юр. лиц много»</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_inv_col_number" id="50">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Колонка счетов: номер счёта</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_inv_col_date" id="51">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Колонка: дата счёта</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_inv_col_paid" id="52">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Колонка: дата оплаты</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_inv_col_inn" id="53">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Колонка: ИНН</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_inv_col_period" id="54">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Колонка: период [с - по]</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_inv_col_status" id="55">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Колонка: статус</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_inv_col_sum" id="56">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Колонка: сумма</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_kzt_rate" id="57">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Курс тенге (делитель)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>4</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="н_portion_size" id="58">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записей за один вызов сервера</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
 	</Attributes>
+	<Commands>
+		<Command name="Запустить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запустить загрузку</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Начать новый запуск за указанный период</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Запустить</Action>
+		</Command>
+		<Command name="ПродолжитьПоследний" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Продолжить последний</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Продолжить прерванный запуск с места остановки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПродолжитьПоследний</Action>
+		</Command>
+		<Command name="Остановить" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Остановить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Остановить после текущего кабинета</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Остановить</Action>
+		</Command>
+		<Command name="ПроверитьВход" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверить вход и адреса</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Войти в iiko и открыть страницы по текущим настройкам</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПроверитьВход</Action>
+		</Command>
+		<Command name="ОчиститьЖурнал" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очистить журнал</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очистить журнал на форме</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОчиститьЖурнал</Action>
+		</Command>
+		<Command name="СохранитьНастройки" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить настройки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать настройки в iiko_settings.json</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СохранитьНастройки</Action>
+		</Command>
+		<Command name="ПеречитатьНастройки" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перечитать из файла</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить несохранённые изменения</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПеречитатьНастройки</Action>
+		</Command>
+		<Command name="НастройкиПоУмолчаниюКоманда" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Значения по умолчанию</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить настройки значениями по умолчанию</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НастройкиПоУмолчаниюКоманда</Action>
+		</Command>
+	</Commands>
 </Form>
